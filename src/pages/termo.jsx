@@ -64,7 +64,7 @@ export const Termo = () => {
 
     return (
         <div className={styles.body}>
-            <div className={styles.header}>TERMO</div>
+            <div className={styles.header}>CLONE TERMO</div>
             <div className={styles.gameContainer}>
                 <Jogo onSubmit={handleSubmit} troca={troca} palavraDoDia={arrayPalavra} palavraEnviada= {palavra} palavra={recebePalavra}/>
             </div>
